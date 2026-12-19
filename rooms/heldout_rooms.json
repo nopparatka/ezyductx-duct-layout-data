@@ -1,0 +1,3031 @@
+{
+ "set": "heldout",
+ "units": {
+  "length": "m",
+  "airflow": "L/s",
+  "neck_size": "inch"
+ },
+ "rooms": [
+  {
+   "room": "H-01",
+   "factor": "F1",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0
+    ],
+    [
+     15,
+     9
+    ],
+    [
+     0,
+     9
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 10.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 13.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-02",
+   "factor": "F2",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     6
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 16.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 16.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 10.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 13.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD19",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD20",
+     "x": 7.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD21",
+     "x": 10.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-03",
+   "factor": "F2",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18.783,
+     0.051
+    ],
+    [
+     19.553,
+     0.204
+    ],
+    [
+     20.296,
+     0.457
+    ],
+    [
+     21,
+     0.804
+    ],
+    [
+     21.653,
+     1.24
+    ],
+    [
+     22.243,
+     1.757
+    ],
+    [
+     22.76,
+     2.347
+    ],
+    [
+     23.196,
+     3
+    ],
+    [
+     23.543,
+     3.704
+    ],
+    [
+     23.796,
+     4.447
+    ],
+    [
+     23.949,
+     5.217
+    ],
+    [
+     24,
+     6
+    ],
+    [
+     23.949,
+     6.783
+    ],
+    [
+     23.796,
+     7.553
+    ],
+    [
+     23.543,
+     8.296
+    ],
+    [
+     23.196,
+     9
+    ],
+    [
+     22.76,
+     9.653
+    ],
+    [
+     22.243,
+     10.243
+    ],
+    [
+     21.653,
+     10.76
+    ],
+    [
+     21,
+     11.196
+    ],
+    [
+     20.296,
+     11.543
+    ],
+    [
+     19.553,
+     11.796
+    ],
+    [
+     18.783,
+     11.949
+    ],
+    [
+     18,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 16.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 19.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 16.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 19.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 22.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD19",
+     "x": 10.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD20",
+     "x": 13.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD21",
+     "x": 16.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD22",
+     "x": 19.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD23",
+     "x": 22.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD24",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD25",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD26",
+     "x": 7.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD27",
+     "x": 10.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD28",
+     "x": 13.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD29",
+     "x": 16.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD30",
+     "x": 19.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-04",
+   "factor": "F3",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     6
+    ],
+    [
+     0,
+     6
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-05",
+   "factor": "F3",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ],
+    [
+     30,
+     18
+    ],
+    [
+     0,
+     18
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 16.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 19.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 22.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 25.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 28.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 16.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 19.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 22.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD19",
+     "x": 25.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD20",
+     "x": 28.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD21",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD22",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD23",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD24",
+     "x": 10.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD25",
+     "x": 13.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD26",
+     "x": 16.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD27",
+     "x": 19.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD28",
+     "x": 22.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD29",
+     "x": 25.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD30",
+     "x": 28.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD31",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD32",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD33",
+     "x": 7.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD34",
+     "x": 10.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD35",
+     "x": 13.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD36",
+     "x": 16.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD37",
+     "x": 19.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD38",
+     "x": 22.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD39",
+     "x": 25.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD40",
+     "x": 28.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD41",
+     "x": 1.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD42",
+     "x": 4.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD43",
+     "x": 7.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD44",
+     "x": 10.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD45",
+     "x": 13.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD46",
+     "x": 16.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD47",
+     "x": 19.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD48",
+     "x": 22.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD49",
+     "x": 25.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD50",
+     "x": 28.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD51",
+     "x": 1.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD52",
+     "x": 4.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD53",
+     "x": 7.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD54",
+     "x": 10.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD55",
+     "x": 13.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD56",
+     "x": 16.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD57",
+     "x": 19.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD58",
+     "x": 22.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD59",
+     "x": 25.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD60",
+     "x": 28.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-06",
+   "factor": "F4",
+   "polygon": [
+    [
+     6,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     9
+    ],
+    [
+     18,
+     9
+    ],
+    [
+     18,
+     15
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     6,
+     9
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD6",
+     "x": 16.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD7",
+     "x": 1.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 140
+    },
+    {
+     "id": "SD8",
+     "x": 4.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 140
+    },
+    {
+     "id": "SD9",
+     "x": 7.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 140
+    },
+    {
+     "id": "SD10",
+     "x": 10.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 140
+    },
+    {
+     "id": "SD11",
+     "x": 13.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 140
+    },
+    {
+     "id": "SD12",
+     "x": 16.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 140
+    },
+    {
+     "id": "SD13",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD14",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD15",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD16",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD17",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    },
+    {
+     "id": "SD18",
+     "x": 10.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 100
+    }
+   ]
+  },
+  {
+   "room": "H-07",
+   "factor": "F4",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     15
+    ],
+    [
+     0,
+     15
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 16.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 16.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 1.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 4.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-08",
+   "factor": "F5",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     4
+    ],
+    [
+     4.144,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 15.951,
+     "y": 3.451,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 13.353,
+     "y": 4.951,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 10.755,
+     "y": 6.451,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 8.157,
+     "y": 7.951,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 5.559,
+     "y": 9.451,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 2.961,
+     "y": 10.951,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 11.853,
+     "y": 2.353,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 9.255,
+     "y": 3.853,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 6.657,
+     "y": 5.353,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 4.059,
+     "y": 6.853,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 1.461,
+     "y": 8.353,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 7.755,
+     "y": 1.255,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 5.157,
+     "y": 2.755,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 2.559,
+     "y": 4.255,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 1.059,
+     "y": 1.657,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-09",
+   "factor": "F5",
+   "polygon": [
+    [
+     14.722,
+     8.5
+    ],
+    [
+     14.135,
+     9.445
+    ],
+    [
+     13.487,
+     10.349
+    ],
+    [
+     12.781,
+     11.209
+    ],
+    [
+     12.021,
+     12.021
+    ],
+    [
+     11.209,
+     12.781
+    ],
+    [
+     10.349,
+     13.487
+    ],
+    [
+     9.445,
+     14.135
+    ],
+    [
+     8.5,
+     14.722
+    ],
+    [
+     7.519,
+     15.247
+    ],
+    [
+     6.506,
+     15.706
+    ],
+    [
+     5.464,
+     16.098
+    ],
+    [
+     4.4,
+     16.421
+    ],
+    [
+     3.317,
+     16.673
+    ],
+    [
+     2.219,
+     16.855
+    ],
+    [
+     1.112,
+     16.964
+    ],
+    [
+     0,
+     17
+    ],
+    [
+     -1.112,
+     16.964
+    ],
+    [
+     -2.219,
+     16.855
+    ],
+    [
+     -3.317,
+     16.673
+    ],
+    [
+     -4.4,
+     16.421
+    ],
+    [
+     -5.464,
+     16.098
+    ],
+    [
+     -6.506,
+     15.706
+    ],
+    [
+     -7.519,
+     15.247
+    ],
+    [
+     -8.5,
+     14.722
+    ],
+    [
+     -9.445,
+     14.135
+    ],
+    [
+     -10.349,
+     13.487
+    ],
+    [
+     -11.209,
+     12.781
+    ],
+    [
+     -12.021,
+     12.021
+    ],
+    [
+     -12.781,
+     11.209
+    ],
+    [
+     -13.487,
+     10.349
+    ],
+    [
+     -14.135,
+     9.445
+    ],
+    [
+     -14.722,
+     8.5
+    ],
+    [
+     -6.928,
+     4
+    ],
+    [
+     -6.472,
+     4.702
+    ],
+    [
+     -5.945,
+     5.353
+    ],
+    [
+     -5.353,
+     5.945
+    ],
+    [
+     -4.702,
+     6.472
+    ],
+    [
+     -4,
+     6.928
+    ],
+    [
+     -3.254,
+     7.308
+    ],
+    [
+     -2.472,
+     7.608
+    ],
+    [
+     -1.663,
+     7.825
+    ],
+    [
+     -0.836,
+     7.956
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0.836,
+     7.956
+    ],
+    [
+     1.663,
+     7.825
+    ],
+    [
+     2.472,
+     7.608
+    ],
+    [
+     3.254,
+     7.308
+    ],
+    [
+     4,
+     6.928
+    ],
+    [
+     4.702,
+     6.472
+    ],
+    [
+     5.353,
+     5.945
+    ],
+    [
+     5.945,
+     5.353
+    ],
+    [
+     6.472,
+     4.702
+    ],
+    [
+     6.928,
+     4
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 6.745,
+     "y": 6.69,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.334,
+     "y": 8.454,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 1.494,
+     "y": 9.382,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": -1.494,
+     "y": 9.382,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": -4.334,
+     "y": 8.454,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": -6.745,
+     "y": 6.69,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 9.308,
+     "y": 8.343,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 7.058,
+     "y": 10.317,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 4.403,
+     "y": 11.699,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 1.496,
+     "y": 12.41,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": -1.496,
+     "y": 12.41,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": -4.403,
+     "y": 11.699,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": -7.058,
+     "y": 10.317,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": -9.308,
+     "y": 8.343,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 11.857,
+     "y": 9.983,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 9.715,
+     "y": 12.077,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 7.211,
+     "y": 13.721,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 4.437,
+     "y": 14.851,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD19",
+     "x": 1.498,
+     "y": 15.427,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD20",
+     "x": -1.498,
+     "y": 15.427,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD21",
+     "x": -4.437,
+     "y": 14.851,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD22",
+     "x": -7.211,
+     "y": 13.721,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD23",
+     "x": -9.715,
+     "y": 12.077,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD24",
+     "x": -11.857,
+     "y": 9.983,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-10",
+   "factor": "F6",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     21,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 16.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 19.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 16.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 19.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 13.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 16.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 19.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD19",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD20",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD21",
+     "x": 7.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD22",
+     "x": 13.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD23",
+     "x": 16.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD24",
+     "x": 19.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-11",
+   "factor": "F6",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     18,
+     0
+    ],
+    [
+     18,
+     18
+    ],
+    [
+     0,
+     18
+    ]
+   ],
+   "columns": [
+    {
+     "x": 6,
+     "y": 6,
+     "side": 0.8
+    },
+    {
+     "x": 12,
+     "y": 6,
+     "side": 0.8
+    },
+    {
+     "x": 6,
+     "y": 12,
+     "side": 0.8
+    },
+    {
+     "x": 12,
+     "y": 12,
+     "side": 0.8
+    }
+   ],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD2",
+     "x": 4.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD3",
+     "x": 7.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD4",
+     "x": 10.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD5",
+     "x": 13.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD6",
+     "x": 16.5,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD7",
+     "x": 1.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD8",
+     "x": 4.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD9",
+     "x": 7.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD10",
+     "x": 10.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD11",
+     "x": 13.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD12",
+     "x": 16.5,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD13",
+     "x": 1.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD14",
+     "x": 4.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD15",
+     "x": 7.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD16",
+     "x": 10.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD17",
+     "x": 13.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD18",
+     "x": 16.5,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD19",
+     "x": 1.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD20",
+     "x": 4.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD21",
+     "x": 7.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD22",
+     "x": 10.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD23",
+     "x": 13.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD24",
+     "x": 16.5,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD25",
+     "x": 1.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD26",
+     "x": 4.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD27",
+     "x": 7.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD28",
+     "x": 10.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD29",
+     "x": 13.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD30",
+     "x": 16.5,
+     "y": 13.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD31",
+     "x": 1.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD32",
+     "x": 4.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD33",
+     "x": 7.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD34",
+     "x": 10.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD35",
+     "x": 13.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    },
+    {
+     "id": "SD36",
+     "x": 16.5,
+     "y": 16.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 110
+    }
+   ]
+  },
+  {
+   "room": "H-12",
+   "factor": "F7",
+   "polygon": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     0
+    ],
+    [
+     24,
+     12
+    ],
+    [
+     0,
+     12
+    ]
+   ],
+   "columns": [],
+   "diffusers": [
+    {
+     "id": "SD1",
+     "x": 1.25,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD2",
+     "x": 3.75,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD3",
+     "x": 6.25,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD4",
+     "x": 8.75,
+     "y": 1.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD5",
+     "x": 1.25,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD6",
+     "x": 3.75,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD7",
+     "x": 6.25,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD8",
+     "x": 8.75,
+     "y": 4.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD9",
+     "x": 1.25,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD10",
+     "x": 3.75,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD11",
+     "x": 6.25,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD12",
+     "x": 8.75,
+     "y": 7.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD13",
+     "x": 1.25,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD14",
+     "x": 3.75,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD15",
+     "x": 6.25,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD16",
+     "x": 8.75,
+     "y": 10.5,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 90
+    },
+    {
+     "id": "SD17",
+     "x": 11.75,
+     "y": 2,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD18",
+     "x": 15.25,
+     "y": 2,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD19",
+     "x": 18.75,
+     "y": 2,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD20",
+     "x": 22.25,
+     "y": 2,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD21",
+     "x": 11.75,
+     "y": 6,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD22",
+     "x": 15.25,
+     "y": 6,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD23",
+     "x": 18.75,
+     "y": 6,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD24",
+     "x": 22.25,
+     "y": 6,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD25",
+     "x": 11.75,
+     "y": 10,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD26",
+     "x": 15.25,
+     "y": 10,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD27",
+     "x": 18.75,
+     "y": 10,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    },
+    {
+     "id": "SD28",
+     "x": 22.25,
+     "y": 10,
+     "shape": "square",
+     "neck_size_in": 12,
+     "airflow_L_s": 170
+    }
+   ]
+  }
+ ]
+}
