@@ -6,6 +6,7 @@ It contains:
 
 - the definitions of 14 of the 16 development rooms and of the 12 held-out rooms (room polygons, columns, diffuser positions and airflows); the geometry of the two development rooms redrawn from published figures, T-01 and L-01, is not included (see "Third-party material"),
 - the evaluated unit positions (40 development, 32 held-out),
+- the outlets from which the layouts of the proposed method were evaluated at the six positions where they differ from the specified outlet,
 - the line segments of every layout of every method in the main development and held-out experiments, except the layouts of T-01 and L-01,
 - the results of the geometric checks for every evaluated position,
 - the hydraulic results for all complete, loop-free layouts,
@@ -19,6 +20,7 @@ It contains:
 | `rooms/heldout_rooms.json` | 12 rooms | The same for the held-out rooms |
 | `unit_positions/development_unit_positions.csv` | 40 | Unit positions evaluated in the development rooms |
 | `unit_positions/heldout_unit_positions.csv` | 32 | Unit positions evaluated in the held-out rooms |
+| `unit_positions/evaluated_outlets.csv` | 6 | Method-specific exceptions to the outlet: the six positions at which the layout of `this_work` was evaluated from another outlet (added in v1.0.1) |
 | `layouts/development_segments.csv` | 5,760 | Line segments of every layout of the five methods, development rooms except T-01 and L-01 |
 | `layouts/heldout_segments.csv` | 6,310 | The same, held-out rooms |
 | `checks/development_checks.csv` | 200 (5 methods × 40) | Common-checker results per method and position |
@@ -36,7 +38,7 @@ All files are UTF-8. CSV files use a comma as separator and a point as decimal m
 - **Rooms.** A room is named by its identifier (development: N-xx, T-01, L-01 and `Test room 1b`; held-out: H-01 to H-12). `factor` is the layout factor of the article (F1 to F7, Tables 5 and 10).
 - **Positions.** A unit position is named by its room and its number `position`. A position keeps the number it had before mirror and rotation duplicates were removed (Section 3.3 of the article), so the numbers of a room may skip (for example H-12 has positions 1, 2 and 4). A position is identified by the pair (`room`, `position`) within its room set.
 - **Methods.** `this_work` = the proposed method; `liang_reimpl` = re-implementation of Liang et al. (2023) in this study; `tang_reimpl` = re-implementation of Tang et al. (2025) in this study, strict reading; `steiner_pure` = Steiner baseline, pure; `steiner_leaf` = Steiner baseline with each diffuser as a leaf (the reference for normalised length).
-- **Main experiments only.** Every layout starts at the unit outlet with zero initial duct length ("tree from the outlet face"), without perturbation of the inputs.
+- **Main experiments only.** Every layout starts at an outlet face with zero initial duct length ("tree from the outlet face"), without perturbation of the inputs. The outlet is the one of `unit_positions/*_unit_positions.csv`, except for the six rows of `unit_positions/evaluated_outlets.csv`.
 
 ## Field descriptions
 
@@ -60,11 +62,25 @@ T-01 and L-01 have a shorter record instead: `geometry_included` = `false`, `sou
 | `discharge_angle_deg` | Discharge direction, counter-clockwise from the +x axis |
 | `unit_width_m` | Unit width, across the discharge direction |
 | `unit_depth_m` | Unit depth, along the discharge direction |
-| `outlet_x_m`, `outlet_y_m` | The outlet (middle of the outlet face) = centre + depth/2 along the discharge direction, computed from the four fields above. It is the root of every layout. In the layouts it appears rounded to 0.01 m. |
+| `outlet_x_m`, `outlet_y_m` | The outlet (middle of the outlet face) = centre + depth/2 along the discharge direction, computed from the four fields above. This is the specified outlet. It is the root of every layout except the six listed in `evaluated_outlets.csv`. In the layouts it appears rounded to 0.01 m. |
 | `initial_duct_length_m` | 0 for every position of the main experiments |
 
 The units are given by their dimensions only. The positions come from the placement rule of the article (Section 2.1, Supplementary Note S7), except in T-01, L-01 and Test room 1b, where the unit and its position were specified manually (Section 3.3). The unit positions of T-01 and L-01 are given in the frame of the redrawn room, whose geometry is not included.
 
+### `unit_positions/evaluated_outlets.csv`
+
+In the two rooms routed in a turned frame, N-09 and H-08, the proposed method selects the discharge direction along an axis of the frame. At six positions this direction differs from the specified one. The unit centre is unchanged. The checks and the hydraulic evaluation of `this_work` at these positions start from the outlet computed from the selected direction (centre + depth/2 along that direction). The other four methods start from the specified outlet at every position. The connection between the specified outlet and the evaluated outlet was not modelled, checked or included in the pressure loss, and the file does not say that the unit can be installed in the selected direction.
+
+| Field | Meaning |
+|---|---|
+| `room`, `position`, `method` | As above; `method` is `this_work` in every row |
+| `specified_discharge_angle_deg` | `discharge_angle_deg` of the unit-position file |
+| `evaluated_discharge_angle_deg` | Direction selected by the method, used to compute the evaluated outlet |
+| `evaluated_outlet_x_m`, `evaluated_outlet_y_m` | Root of the layout of `this_work` at this position |
+
+Default rule: a method, room and position not listed in this file starts at `outlet_x_m`, `outlet_y_m` of the unit-position file. With the specified outlet instead, the layouts of `this_work` at N-09 positions 1 and 2 and H-08 positions 4 and 5 lie more than 50 mm from the outlet, the attachment tolerance of the checker.
+
+Sensitivity filter of the article: the analysis restricted to coinciding outlets removes these six positions (N-09 positions 1 and 2; H-08 positions 1, 2, 4 and 5) for all five methods and keeps every other row of the check and hydraulic files unchanged.
 ### `layouts/*_segments.csv`
 
 One row per straight line segment of a layout.
@@ -163,6 +179,11 @@ The counts of Tables 7 and 10, the eligible counts of Tables 9 and 11, the media
 Two development rooms of the article are redrawn from published figures: **T-01** from X. Tang, J. Zhang, B. Hou, An optimization design method for ductwork of air distribution systems in open spaces, Build. Environ. 271 (2025) 112596, https://doi.org/10.1016/j.buildenv.2025.112596, Fig. 2, and **L-01** from R. Liang, C. Wang, P. Wang, S. Yoon, Realization of rule-based automated design for HVAC duct layout, J. Build. Eng. 80 (2023) 107946, https://doi.org/10.1016/j.jobe.2023.107946, Fig. 31. Their room outlines (`polygon`) and diffuser positions (`diffusers`: `x`, `y`) are not distributed in this dataset. All five methods were evaluated on these two rooms. The segments of the resulting layouts are withheld because their endpoints reproduce the diffuser positions. The two figures show the plans; neither gives dimensions, and the scale used in the article was set in that study (Supplementary Table S1 and Fig. S1 of the article give the diffuser spacing and the overall extents). The airflow of 125 L/s per diffuser of T-01 is the value stated by Tang et al.
 
 All other rooms were defined for this study. The unit positions, the check results, the hydraulic results and the room vectors of T-01 and L-01 were generated in this study and are included.
+
+## Version history
+
+- **v1.0.1** (19 Dec 2026): added `unit_positions/evaluated_outlets.csv` and corrected the description of `outlet_x_m`, `outlet_y_m`, which v1.0.0 called the root of every layout. No other file changed.
+- **v1.0.0** (19 Dec 2026): first release.
 
 ## Licence
 
