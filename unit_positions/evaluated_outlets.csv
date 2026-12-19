@@ -1,0 +1,7 @@
+room,position,method,specified_discharge_angle_deg,evaluated_discharge_angle_deg,evaluated_outlet_x_m,evaluated_outlet_y_m
+N-09,1,this_work,90,135,8.450351,0.875649
+N-09,2,this_work,180,225,14.124351,3.408351
+H-08,1,this_work,90,150,5.614716,0.80575
+H-08,2,this_work,180,150,17.070716,3.17175
+H-08,4,this_work,-90,-30,2.251284,11.19425
+H-08,5,this_work,0,-30,0.929284,5.93425
